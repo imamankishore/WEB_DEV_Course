@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selector</title>
+    <style>
+        /* Element Selector */
+        /* div {
+            background-color: rgb(231, 128, 128);
+        } */
+
+
+        /* Class Selector */
+        .red {
+            background-color: rgb(231, 128, 128);
+        }
+
+        /* ID Selector */
+        #green {
+            background-color: rgb(128, 231, 128);
+        }
+
+
+        /* Child selectors */
+        div > p {
+            background-color: rgb(128, 128, 231);
+        }
+
+
+        /* Desendant selectors */
+        div p {
+            background-color: rgb(231, 231, 128);
+        }
+
+
+        /* universal selector */
+        * {
+            margin: 5px;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class ='red'> Hi am a div
+        <p> Hi am a paragraph</p>
+    </div>
+
+    <div>  
+        <article>
+            <p> Hi am a paragraph under article</p></div>
+        </article>
+    </div>
+    <div id =green> Hi am another div</div>
+</body>
+</html>
